@@ -41,6 +41,9 @@ a:hover{text-decoration:underline}
 .btn-top{border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:4px 13px;font:inherit;font-size:13px;cursor:pointer}
 .btn-top:hover{background:rgba(255,255,255,.18)}
 .wrap{max-width:1080px;margin:0 auto;padding:20px 18px 64px}
+.back{display:inline-flex;align-items:center;gap:8px;font-size:17px;font-weight:700;color:var(--ink);padding:8px 20px 8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);box-shadow:var(--shadow);margin-bottom:16px}
+.back::before{content:"";width:9px;height:9px;border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);margin-left:4px}
+.back:hover{border-color:var(--brand2);color:var(--brand2);text-decoration:none}
 .hero{display:grid;grid-template-columns:258px minmax(0,1fr);background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
 .hero-date{background:linear-gradient(160deg,#172b4f,#24467e);color:#fff;padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#ffd2cc;letter-spacing:.08em}
@@ -186,6 +189,7 @@ a:hover{text-decoration:underline}
   </div>
 </header>
 <main class="wrap" id="top">
+  <a class="back" href="../index.html" aria-label="返回全部日期">返回全部日期</a>
   <section class="hero">
     <div class="hero-date">
       <span class="kicker"><i></i>收盘日报 · 盘后全量</span>
